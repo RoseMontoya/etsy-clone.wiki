@@ -11,5 +11,6 @@ create Product /products/new GET
 update product shop/products/:product_id/edit GET
 
 cart /cart
+purchased /cart/success
 
-
+reviews /reviews/current
