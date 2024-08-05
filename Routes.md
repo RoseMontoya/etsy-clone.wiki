@@ -1,4 +1,4 @@
-home /
+home / 
 user products /products/current
 user favs /favorites/current
 product page /products/:product_id GET, POST, PUT, DELETE
