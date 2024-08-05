@@ -1,16 +1,11 @@
-home / 
+# Frontend
+home: / 
+Current user products: /products/current
+Current user favs: /favorites/current
+Product page: /products/:product_id 
+Create Product: /products/new 
+update product: shop/products/:product_id/edit 
+cart: /cart
+purchased: /cart/success
+reviews: /reviews/current
 
-user products /products/current
-
-user favs /favorites/current
-
-product page /products/:product_id GET, POST, PUT, DELETE
-
-create Product /products/new GET
-
-update product shop/products/:product_id/edit GET
-
-cart /cart
-purchased /cart/success
-
-reviews /reviews/current
