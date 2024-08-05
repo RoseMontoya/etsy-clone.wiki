@@ -1,4 +1,4 @@
-Products
+## Products
 
 -[] Users should be able to view all Products.
 -[] Users should be able to create a Product.
