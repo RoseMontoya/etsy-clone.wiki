@@ -6,8 +6,10 @@ cart preview dropdown:
 
 cart detail:
 <img width="1179" alt="Screenshot 2024-08-06 at 4 43 45 PM" src="https://github.com/user-attachments/assets/67cda1da-f920-4891-8ecd-59812ab6869d">
+
 cart detail with 3 items to edit:
 <img width="1146" alt="Screenshot 2024-08-06 at 4 49 29 PM" src="https://github.com/user-attachments/assets/dd413010-189f-434f-8112-5830097bf278">
+
 cart detail with 1 item:
 <img width="730" alt="Screenshot 2024-08-06 at 4 49 41 PM" src="https://github.com/user-attachments/assets/00557491-8a9f-4e8a-a663-a7ecff8bddfc">
 
