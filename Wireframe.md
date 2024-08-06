@@ -1,5 +1,5 @@
 
-![image](https://github.com/user-attachments/assets/0eac0051-fcfd-4687-9dfb-ed5cd27446f2)
+<img width="1357" alt="Screenshot 2024-08-06 at 4 33 53 PM" src="https://github.com/user-attachments/assets/6e01dea6-54e1-4a4e-b25a-28761b83924d">
 
 <img width="452" alt="cart_modal" src="https://github.com/user-attachments/assets/884dcc05-c8e8-44c0-b4b1-6c8d5c4605ff">
 
