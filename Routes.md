@@ -1,4 +1,4 @@
-# Frontend
+# Frontend Routes
 home: / 
 
 Current user products: /products/current
@@ -17,3 +17,6 @@ purchased: /cart/success
 
 reviews: /reviews/current
 
+***
+
+# Backend Routes
