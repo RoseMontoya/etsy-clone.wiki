@@ -1,8 +1,16 @@
 
 <img width="1357" alt="Screenshot 2024-08-06 at 4 33 53 PM" src="https://github.com/user-attachments/assets/61b5d00d-42b3-49bf-b991-7868a8751525">
 
+<img width="464" alt="Screenshot 2024-08-06 at 4 40 54 PM" src="https://github.com/user-attachments/assets/e21a63ed-bc59-4c79-a066-51faca259304">
 
-<img width="452" alt="cart_modal" src="https://github.com/user-attachments/assets/884dcc05-c8e8-44c0-b4b1-6c8d5c4605ff">
+<img width="1179" alt="Screenshot 2024-08-06 at 4 43 45 PM" src="https://github.com/user-attachments/assets/67cda1da-f920-4891-8ecd-59812ab6869d">
+
+<img width="1146" alt="Screenshot 2024-08-06 at 4 49 29 PM" src="https://github.com/user-attachments/assets/dd413010-189f-434f-8112-5830097bf278">
+
+<img width="730" alt="Screenshot 2024-08-06 at 4 49 41 PM" src="https://github.com/user-attachments/assets/00557491-8a9f-4e8a-a663-a7ecff8bddfc">
+
+
+
 
 <img width="1181" alt="checkout" src="https://github.com/user-attachments/assets/31be4111-4a1a-45e0-840d-b9a4694b4bb4">
 
