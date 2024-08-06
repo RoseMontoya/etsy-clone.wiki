@@ -1,17 +1,35 @@
 
+![image](https://github.com/user-attachments/assets/0eac0051-fcfd-4687-9dfb-ed5cd27446f2)
+
 <img width="452" alt="cart_modal" src="https://github.com/user-attachments/assets/884dcc05-c8e8-44c0-b4b1-6c8d5c4605ff">
+
 <img width="1181" alt="checkout" src="https://github.com/user-attachments/assets/31be4111-4a1a-45e0-840d-b9a4694b4bb4">
+
 <img width="1198" alt="fav_and_products_page" src="https://github.com/user-attachments/assets/10f0fc7e-4ed9-4b44-b974-d4f4f47ed9d2">
+
 <img width="1193" alt="home_page_logged_in" src="https://github.com/user-attachments/assets/9b93d56c-fdfa-4041-8ad6-05d8e4b8a512">
+
 <img width="1166" alt="home_page_logged_in2" src="https://github.com/user-attachments/assets/524e99cd-f4c3-4147-bc64-fa62c72b011c">
+
 <img width="1198" alt="landing_page" src="https://github.com/user-attachments/assets/13fc21e8-3535-43ea-928a-3fe58ec78b15">
+
 <img width="1143" alt="landing_page2" src="https://github.com/user-attachments/assets/75befe5f-0857-4242-89a0-ecf3e12c9a81">
+
 <img width="1187" alt="product_detail1" src="https://github.com/user-attachments/assets/63b79883-5db1-4f7b-8675-450a6d3ad545">
+
 <img width="1183" alt="product_detail2" src="https://github.com/user-attachments/assets/d8e2cffc-5d26-496f-b76c-ae56dcf84ae7">
+
 <img width="1183" alt="product_detail3" src="https://github.com/user-attachments/assets/df644f29-ecc5-4211-a97f-3a0488ac5b46">
+
 <img width="1187" alt="products_all" src="https://github.com/user-attachments/assets/f20093f0-9d10-46f0-a844-963f7ed0c1ca">
+
 <img width="327" alt="profile_dropdown" src="https://github.com/user-attachments/assets/4a459b21-0e60-4171-9237-3edb16764bc3">
+
 <img width="793" alt="reviews" src="https://github.com/user-attachments/assets/c9786d0a-213d-4de5-9852-fb46d7f50fcb">
+
 <img width="489" alt="sign_in_modal" src="https://github.com/user-attachments/assets/57d21842-05db-4895-b0c9-6906cef1abcc">
+
 <img width="475" alt="sign_up_modal" src="https://github.com/user-attachments/assets/69ef471d-f44f-4d6b-8a9d-d3a1907295d7">
+
 <img width="130" alt="tooltip_nav_bar" src="https://github.com/user-attachments/assets/4e83220e-bcce-42e6-810c-79ce276d4e22">
+
