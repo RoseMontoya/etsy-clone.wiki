@@ -20,3 +20,13 @@ reviews: /reviews/current
 ***
 
 # Backend Routes
+
+* *** All routes will be prefixed with /api ***
+
+## User 
+
+Get current User: /session GET
+
+Login: /session POST
+
+Sign up: /user POST
