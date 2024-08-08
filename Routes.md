@@ -21,7 +21,7 @@ reviews: /reviews/current
 
 # Backend Routes
 
-* *** All routes will be prefixed with /api ***
+*** All routes will be prefixed with /api ***
 
 ## User 
 
@@ -67,9 +67,26 @@ Delete a Review: /reviews/:reviewId DELETE
 
 Get Cart of Current User: /carts/current GET
 
-Add Item to Cart:  POST 
+Create Cart: /carts POST
 
-Delete Cart:
+Add Item to Cart: /carts/:cartId/items POST 
 
-Delete Cart Item:
+Update Item in Cart: /cart-items/:itemId PUT
 
+Delete Cart: /carts/:cartId DELETE
+
+Delete Cart Item: /cart-items/:itemId DELETE
+
+## Favorites
+
+Get Favs of Current User: /favorites/current GET
+
+Add Fav: /favorites POST
+
+Delete Favs: /favorites/:favoriteId DELETE
+
+## Images
+
+Edit Product Image: /product-image/:imageId PUT
+
+Delete Product Image: /product-image/:imageId DELETE
