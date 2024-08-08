@@ -68,6 +68,10 @@
 
 <img width="358" alt="login-error" src="https://github.com/user-attachments/assets/de6170b0-fd07-430a-89c6-3955d1c241c1">
 
+<img width="359" alt="Screenshot 2024-08-08 at 10 45 04 AM" src="https://github.com/user-attachments/assets/b71c96da-bc77-46fa-a445-6e71d9c15980">
+
+<img width="361" alt="Screenshot 2024-08-08 at 10 45 21 AM" src="https://github.com/user-attachments/assets/55d6b5ac-192b-4590-80e9-03a94d883882">
+
 # Sign Up
 
 <img width="475" alt="sign_up_modal" src="https://github.com/user-attachments/assets/cd2a3883-6f9f-4650-add6-b934579639d2">
