@@ -30,3 +30,46 @@ Get current User: /session GET
 Login: /session POST
 
 Sign up: /user POST
+
+## Product
+
+Get All Products: /products GET
+
+Get All Products of Current User: /products/current GET
+
+??? Get All Products by User Id: /products/:userId GET ???
+
+Get Product by Product Id: /products/:productId GET
+
+Create New Product: /products POST
+
+Add Image to Product based on Product Id: /products/:productId/images POST
+
+Edit Product: /products/:productId PUT
+
+Delete Product: /products/:productId DELETE
+
+## Review
+
+Get all Reviews of Current User: /reviews/current GET
+
+Get all Reviews by User Id: /products/:userId/reviews GET ????
+
+Get all Reviews by Product Id: /products/:productId/reviews GET
+
+Create a Review: /products/:productId/reviews POST
+
+Edit a Review: /reviews/:reviewId PUT
+
+Delete a Review: /reviews/:reviewId DELETE
+
+## Cart
+
+Get Cart of Current User: /carts/current GET
+
+Add Item to Cart:  POST 
+
+Delete Cart:
+
+Delete Cart Item:
+
