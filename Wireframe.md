@@ -66,10 +66,19 @@
 
 <img width="489" alt="sign_in_modal" src="https://github.com/user-attachments/assets/3cf8f9cd-bedb-4d68-b5c2-edff91d6fcc3">
 
+<img width="358" alt="login-error" src="https://github.com/user-attachments/assets/de6170b0-fd07-430a-89c6-3955d1c241c1">
 
 # Sign Up
 
 <img width="475" alt="sign_up_modal" src="https://github.com/user-attachments/assets/cd2a3883-6f9f-4650-add6-b934579639d2">
+
+* Needs at least one char in each input before you can submit. Button turn black (like login) when you can.
+
+<img width="352" alt="signup-error1" src="https://github.com/user-attachments/assets/a070d49a-ac52-4804-ae30-6d81d9592788">
+
+<img width="355" alt="signup-error2" src="https://github.com/user-attachments/assets/7b2d9e52-1e0a-4b40-9308-b8744be02cba">
+
+<img width="357" alt="signup-error3" src="https://github.com/user-attachments/assets/4678018e-dce4-4612-93df-1f58824f78b0">
 
 # Nav Bar: Tooltip
 
