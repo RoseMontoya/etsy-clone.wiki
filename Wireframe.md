@@ -14,7 +14,8 @@
 
 # cart detail:
 
-<img width="1179" alt="355630399-67cda1da-f920-4891-8ecd-59812ab6869d" src="https://github.com/user-attachments/assets/e6d7bf9d-f8cc-4d8e-beba-b332df5351b5">
+<img width="1179" alt="355630399-67cda1da-f920-4891-8ecd-59812ab6869d" src="https://github.com/user-attachments/assets/8c26fb4c-b874-478e-8516-dc396f9c88f3">
+
 
 # cart detail with 3 items to edit:
 
@@ -27,11 +28,11 @@
 
 # fav_and_products_page:
 
-<img width="939" alt="Screenshot 2024-08-06 at 9 39 57 PM" src="https://github.com/user-attachments/assets/72cfedd6-f0de-47bd-9025-3a27034cf011">
+![listings](https://github.com/user-attachments/assets/55541462-e370-412a-87c5-7a6fb5c4bb78)
 
 # Home Page Logged In
 
-<img width="1193" alt="home_page_logged_in" src="https://github.com/user-attachments/assets/9b93d56c-fdfa-4041-8ad6-05d8e4b8a512">
+<img width="1190" alt="home_page_logged_in" src="https://github.com/user-attachments/assets/99975b1c-0c06-4c8f-857d-120368ab399a">
 
 <img width="1166" alt="home_page_logged_in2" src="https://github.com/user-attachments/assets/524e99cd-f4c3-4147-bc64-fa62c72b011c">
 
@@ -43,9 +44,9 @@
 
 # Product Detail Page
 
-<img width="1187" alt="product_detail1" src="https://github.com/user-attachments/assets/63b79883-5db1-4f7b-8675-450a6d3ad545">
+<img width="1187" alt="product_detail1" src="https://github.com/user-attachments/assets/bf6ee888-6dfd-4e73-b2de-e2913195db3d">
 
-<img width="1183" alt="product_detail2" src="https://github.com/user-attachments/assets/d8e2cffc-5d26-496f-b76c-ae56dcf84ae7">
+<img width="1183" alt="product_detail2" src="https://github.com/user-attachments/assets/34df854c-02e4-4590-94ce-24a2429375dc">
 
 <img width="1183" alt="product_detail3" src="https://github.com/user-attachments/assets/df644f29-ecc5-4211-a97f-3a0488ac5b46">
 
@@ -59,15 +60,16 @@
 
 # Reviews
 
-<img width="793" alt="reviews" src="https://github.com/user-attachments/assets/c9786d0a-213d-4de5-9852-fb46d7f50fcb">
+<img width="793" alt="reviews" src="https://github.com/user-attachments/assets/43b33433-dd57-4e84-a1b2-8c774bbc8b42">
 
 # Sign In
 
-<img width="489" alt="sign_in_modal" src="https://github.com/user-attachments/assets/57d21842-05db-4895-b0c9-6906cef1abcc">
+<img width="489" alt="sign_in_modal" src="https://github.com/user-attachments/assets/3cf8f9cd-bedb-4d68-b5c2-edff91d6fcc3">
 
-# Sing Up
 
-<img width="475" alt="sign_up_modal" src="https://github.com/user-attachments/assets/69ef471d-f44f-4d6b-8a9d-d3a1907295d7">
+# Sign Up
+
+<img width="475" alt="sign_up_modal" src="https://github.com/user-attachments/assets/cd2a3883-6f9f-4650-add6-b934579639d2">
 
 # Nav Bar: Tooltip
 
