@@ -18,6 +18,7 @@
 }
 ```
 * GET /api/products/:productId
+```
 {
   id: 1
   title: 'product name'
@@ -52,3 +53,4 @@
            updated_at:
            }
 }
+```
