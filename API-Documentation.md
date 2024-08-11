@@ -3,20 +3,24 @@
 * Successful Response:
 ```
 {
-  id: 1
-  title: 'product name'
-  price: 33.23
+  id: 1,
+  title: 'product name',
+  price: 33.23,
   seller: {
-           userName: 'seller name'
+           id: 1,
+           userName: 'seller name',
            seller_rating:
            review_count:
           }
   quantity: 26
+  category_id: 1
+  description: 'product description'
   preview_image: 'image url'
   created_at: "2021-11-19 20:39:36"
   updated_at: "2021-11-19 20:39:36"
 }
 ```
+## Get Product by Product Id
 * GET /api/products/:productId
 ```
 {
@@ -25,7 +29,7 @@
   seller: {
           id: 1
           username: 'seller username'
-          avg_rating:
+          seller_rating:
           review_count:
           }
   description: 'product description'
